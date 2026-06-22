@@ -1,0 +1,43 @@
+// Car catalog. Stats are 0..1 for UI bars and feed the driving physics.
+export const CARS = [
+  {
+    id: "comet",
+    name: "Crimson Comet",
+    tagline: "Mid-engine street rocket",
+    body: "sports",
+    colors: [0xff3b30, 0x111418, 0xf2c200, 0x2e63ff],
+    stats: { top: 0.95, accel: 0.9, grip: 0.82 },
+    phys: { maxSpeed: 78, power: 34, grip: 0.92, steer: 2.4 },
+    dims: { len: 4.2, wid: 1.95, ride: 0.42, cabin: 0.62, roof: -0.2 },
+  },
+  {
+    id: "fog",
+    name: "Fog City GT",
+    tagline: "Grand tourer, built for the hills",
+    body: "coupe",
+    colors: [0x3a7d44, 0x2b3a55, 0xb0b7bf, 0x7a2e2e],
+    stats: { top: 0.82, accel: 0.74, grip: 0.9 },
+    phys: { maxSpeed: 70, power: 28, grip: 0.98, steer: 2.2 },
+    dims: { len: 4.5, wid: 1.9, ride: 0.5, cabin: 0.7, roof: 0.0 },
+  },
+  {
+    id: "trolley",
+    name: "Cable Cruiser",
+    tagline: "Classic roadster with character",
+    body: "classic",
+    colors: [0x8a1f2b, 0x1d3b2a, 0x243b53, 0xd9c7a3],
+    stats: { top: 0.6, accel: 0.55, grip: 0.7 },
+    phys: { maxSpeed: 56, power: 22, grip: 0.85, steer: 2.0 },
+    dims: { len: 4.7, wid: 1.85, ride: 0.6, cabin: 0.72, roof: 0.05 },
+  },
+  {
+    id: "summit",
+    name: "Summit 4x4",
+    tagline: "Tackles Twin Peaks without blinking",
+    body: "suv",
+    colors: [0x2f4f4f, 0xd98c00, 0xf4f4f4, 0x14306b],
+    stats: { top: 0.7, accel: 0.66, grip: 0.95 },
+    phys: { maxSpeed: 62, power: 26, grip: 1.05, steer: 2.05 },
+    dims: { len: 4.6, wid: 2.05, ride: 0.78, cabin: 0.95, roof: 0.18 },
+  },
+];

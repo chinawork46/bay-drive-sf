@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>Bay Drive — San Francisco</title>
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚗</text></svg>" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./vendor/three.module.js"
+    }
+  }
+  </script>
+</head>
+<body>
+  <canvas id="scene"></canvas>
+
+  <!-- ============ MENU / CAR SELECT ============ -->
+  <div id="menu" class="screen">
+    <div class="menu-inner">
+      <header class="title-block">
+        <h1>BAY&nbsp;DRIVE</h1>
+        <p class="subtitle">Cruise San Francisco · pick your ride</p>
+      </header>
+
+      <div class="garage">
+        <button class="arrow" id="prevCar" aria-label="Previous car">‹</button>
+        <div class="car-stage">
+          <canvas id="preview"></canvas>
+        </div>
+        <button class="arrow" id="nextCar" aria-label="Next car">›</button>
+      </div>
+
+      <div class="car-info">
+        <div class="car-name" id="carName">—</div>
+        <div class="car-tagline" id="carTagline">—</div>
+        <div class="stats" id="carStats"></div>
+        <div class="swatches" id="swatches"></div>
+      </div>
+
+      <button class="drive-btn" id="startBtn">DRIVE&nbsp;→</button>
+      <div class="hint">Arrow keys / WASD to drive · Space to brake · C to change camera · R to reset</div>
+    </div>
+  </div>
+
+  <!-- ============ IN-GAME HUD ============ -->
+  <div id="hud" class="hidden">
+    <div class="speedo">
+      <span id="speedVal">0</span><span class="unit">MPH</span>
+    </div>
+    <canvas id="minimap" width="200" height="200"></canvas>
+    <div id="landmarkPop" class="landmark-pop"></div>
+    <button id="backBtn" title="Back to garage">⏎ Garage</button>
+    <div id="discovered" class="discovered"></div>
+  </div>
+
+  <div id="loading" class="loading">Building San Francisco…</div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
